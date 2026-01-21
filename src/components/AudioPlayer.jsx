@@ -8,7 +8,7 @@ export default function AudioPlayer({ mood }) {
 
     // Audio Sources (Placeholders - User needs to replace these in public folder)
     const RAIN_URL = "https://assets.mixkit.co/active_storage/sfx/2496/2496-preview.mp3"; // Free rain sound
-    const SONG_URL = "/tum-se-hi.mp3"; // Local file
+    const SONG_URL = "./tum-se-hi.mp3"; // Relative path for GitHub Pages support
 
     useEffect(() => {
         if (mood === "gloomy") {
