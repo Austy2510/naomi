@@ -8,9 +8,7 @@ export default function AudioPlayer({ mood }) {
 
     // Audio Sources (Placeholders - User needs to replace these in public folder)
     const RAIN_URL = "https://assets.mixkit.co/active_storage/sfx/2496/2496-preview.mp3"; // Free rain sound
-    // const SONG_URL = "/tum-se-hi.mp3"; // Expected local file
-    // Using a sample uplifting track for demo purposes if local file missing
-    const SONG_URL = "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
+    const SONG_URL = "/tum-se-hi.mp3"; // Local file
 
     useEffect(() => {
         if (mood === "gloomy") {
